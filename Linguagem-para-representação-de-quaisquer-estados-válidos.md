@@ -1,10 +1,10 @@
-ESTADO INICIAL  
+**ESTADO INICIAL**  
 OitoPecas([vazio,1,3,4,2,5,7,8,6])   
 
-ESTADO INTERMEDIÁRIO  
+**ESTADO INTERMEDIÁRIO**  
 OitoPecas([1,2,3,4,vazio,5,7,8,6])   
 
-ESTADO FINAL  
+**ESTADO FINAL**  
 OitoPecas([1,2,3,4,5,6,7,8,vazio])  
   
 OitoPecas(ladrilho) -> onde ladrilhos é uma lista [Cn] de 9 elementos com Cn sendo: número | vazio  
