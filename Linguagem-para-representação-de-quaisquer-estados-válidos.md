@@ -1,14 +1,14 @@
 **ESTADO INICIAL**  
 OitoPecas([vazio,1,3,4,2,5,7,8,6])  
-![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_inicial.png)    
+![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_inicial.PNG)    
 
 **ESTADO INTERMEDIÁRIO**  
 OitoPecas([1,2,3,4,vazio,5,7,8,6])  
-![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_intermediario.png)      
+![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_intermediario.PNG)      
 
 **ESTADO FINAL**  
 OitoPecas([1,2,3,4,5,6,7,8,vazio])  
-![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_final.png)     
+![Classe](https://github.com/odranoel7/8puzzle/blob/master/imagens_estados/estado_final.PNG)     
   
 OitoPecas(ladrilho) -> onde ladrilhos é uma lista [Cn] de 9 elementos com Cn sendo: número | vazio  
   
